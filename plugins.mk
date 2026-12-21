@@ -9,7 +9,7 @@ PLUGIN_LIST := \
   github.com/plasmash/plasmactl-model@v1.8.1 \
   github.com/plasmash/plasmactl-component@v1.3.4 \
   github.com/plasmash/plasmactl-platform@v1.10.2 \
-  github.com/plasmash/plasmactl-node@v1.6.0 \
+  github.com/plasmash/plasmactl-node@v1.7.0 \
   github.com/plasmash/plasmactl-zone@v1.2.1 \
   github.com/plasmash/plasmactl-processors@v0.1.1
 
